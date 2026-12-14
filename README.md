@@ -1,9 +1,5 @@
 # BabyGrowth Tracker 👶📈
 
-> **Projet Mobile - Livrable Final**
->
-> *Note : Ce projet doit être rendu avant le 6 janvier 2026.*
-
 ## 📝 Présentation
 
 **BabyGrowth Tracker** est une application mobile IOS/Android conçue pour accompagner les parents dans le suivi rigoureux et serein de la croissance de leurs enfants. L'application combine des outils de mesure médicaux, un calendrier de santé intelligent et des conseils d'experts, le tout dans une interface haut de gamme.
